@@ -201,9 +201,8 @@ I maintain a personal cybersecurity research environment supporting controlled s
 
 ### Selected Public Projects
 
-- [Unquoted Service Paths](https://github.com/port-zero-cyber/unquoted-service-paths) — PowerShell-based security assessment and remediation utilities.
+- [Unquoted Service Paths](https://github.com/port-zero-cyber/unquoted-service-paths) - PowerShell security assessment utilities, remediation research, and laboratory documentation.
 - [Password Mask Analyzer](https://github.com/port-zero-cyber/password-mask-analyzer) — Python-based password pattern analysis.
-- [Unquoted Service Paths Lab Demonstration](https://github.com/port-zero-cyber/lab-demo-unquoted-service-paths) — Controlled cybersecurity laboratory demonstration.
 - [Security Awareness Guide](https://github.com/port-zero-cyber/Security-Awareness-Guide-Vol.-1) — Cybersecurity educational resources.
 - [Cyber Prompts](https://github.com/port-zero-cyber/Cyber-Prompts) — AI prompt resources for cybersecurity professionals.
 
