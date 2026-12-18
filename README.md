@@ -15,6 +15,34 @@ My professional background includes cybersecurity advisory services, security op
 
 I am the founder of two technology companies focused on cybersecurity resilience and innovative software development.
 
+## Professional Portfolio
+
+Explore my comprehensive professional portfolio containing
+23 technical and educational PDF documents across eight
+published sections.
+
+**[View My Professional Technical Portfolio](https://github.com/port-zero-cyber/professional-portfolio)**
+
+### Featured Products and Engineering Evidence
+
+| Portfolio | Supporting Evidence |
+|---|---|
+| [Incident Response Plan Builder](https://github.com/port-zero-cyber/professional-portfolio/tree/main/featured-projects/incident-response-plan-builder) | Technical case study and software-generated demonstration |
+| [Cyber Readiness Score](https://github.com/port-zero-cyber/professional-portfolio/tree/main/featured-projects/cyber-readiness-score) | Product engineering case study |
+| [SarcasticGPS](https://github.com/port-zero-cyber/professional-portfolio/tree/main/featured-projects/sarcasticgps) | Mobile application engineering case study |
+| [Software Engineering and DevSecOps](https://github.com/port-zero-cyber/professional-portfolio/tree/main/software-engineering/devsecops) | Five engineering publications |
+| [Secure Application Architecture](https://github.com/port-zero-cyber/professional-portfolio/tree/main/software-engineering/secure-application-architecture) | Six architecture and security publications |
+| [Cyber Range and Security Research](https://github.com/port-zero-cyber/professional-portfolio/tree/main/cybersecurity-research/cyber-range) | Laboratory documentation and public research |
+| [Cyber Goblin Framework and Educational Resources](https://github.com/port-zero-cyber/professional-portfolio/tree/main/educational-resources/cyber-goblin-framework) | Four original educational publications |
+| [Technical Articles and Publications](https://github.com/port-zero-cyber/professional-portfolio/tree/main/publications/articles) | Professional articles and cybersecurity insights |
+
+The portfolio showcases authentic engineering documentation,
+original publications, and software-generated demonstrations
+without disclosing proprietary commercial source code.
+
+---
+
+
 ## Companies
 
 ### PORT::ZERO Cyber Solutions, LLC
@@ -198,6 +226,15 @@ I maintain a personal cybersecurity research environment supporting controlled s
 ---
 
 ## Publications & Technical Education
+
+### The PORT::ZERO Perspective
+
+Cybersecurity insights and practical guidance focused on
+organizational preparedness, risk management, emerging
+threats, security awareness, and cybersecurity resilience.
+
+[Explore the PORT::ZERO Cybersecurity Blog](https://portzerocyber.com/port-zero-blog)
+
 
 ### Published Articles
 
