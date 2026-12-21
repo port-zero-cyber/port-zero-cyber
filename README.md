@@ -27,6 +27,7 @@ published sections.
 
 | Portfolio | Supporting Evidence |
 |---|---|
+| [4o11o - Independent Open Source](https://github.com/port-zero-cyber/professional-portfolio/tree/main/featured-projects/4o11o) | SDLC case study and public source |
 | [Incident Response Plan Builder](https://github.com/port-zero-cyber/professional-portfolio/tree/main/featured-projects/incident-response-plan-builder) | Technical case study and software-generated demonstration |
 | [Cyber Readiness Score](https://github.com/port-zero-cyber/professional-portfolio/tree/main/featured-projects/cyber-readiness-score) | Product engineering case study |
 | [SarcasticGPS](https://github.com/port-zero-cyber/professional-portfolio/tree/main/featured-projects/sarcasticgps) | Mobile application engineering case study |
@@ -45,6 +46,23 @@ without disclosing proprietary commercial source code.
 ---
 
 
+## Independent Open-Source Projects
+
+### 4o11o - Create. Scan. Share.
+
+**Status:** v1.0.0 released December 21, 2026  
+**Classification:** Independent personal open-source project; unaffiliated with PORT::ZERO Cyber Solutions, LLC and Faulty Logic Labs, LLC.
+
+A free, privacy-first digital contact card, professional landing-page, and QR code generator developed using a structured, security-focused Software Development Life Cycle (SDLC).
+
+Evidence includes 67 mapped requirements, 14 mapped threats, 18/18 accepted release criteria, 77 passing native tests, and 321 passing cross-browser checks.
+
+- [Open the Free 4o11o Builder](https://port-zero-cyber.github.io/connect/create/)
+- [View Source Code and Technical Documentation](https://github.com/port-zero-cyber/connect)
+- [Download Official v1.0.0 Release](https://github.com/port-zero-cyber/connect/releases/tag/v1.0.0)
+- [Review the SDLC Project Portfolio (PDF)](https://github.com/port-zero-cyber/professional-portfolio/blob/main/featured-projects/4o11o/4o11o_v1.0.0_SDLC_Project_Portfolio.pdf)
+
+---
 ## Companies
 
 ### PORT::ZERO Cyber Solutions, LLC
